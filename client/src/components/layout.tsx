@@ -84,6 +84,11 @@ export function Layout({ children }: { children: React.ReactNode }) {
               />
             </div>
 
+            <Link href="/auth">
+              <Button variant="ghost" className="text-muted-foreground hover:text-primary uppercase tracking-widest text-xs font-mono mr-2">
+                Login
+              </Button>
+            </Link>
             <Link href="/register">
               <Button className="cyber-border bg-primary hover:bg-primary/90 text-white font-display uppercase tracking-widest rounded-none">
                 Get Tickets

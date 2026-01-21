@@ -8,6 +8,7 @@ import EventsPage from "@/pages/events";
 import NoticePage from "@/pages/notice";
 import ProfilePage from "@/pages/profile";
 import AdminPage from "@/pages/admin";
+import AuthPage from "@/pages/auth";
 
 function Router() {
   return (
@@ -18,6 +19,7 @@ function Router() {
       <Route path="/notices" component={NoticePage} />
       <Route path="/profile" component={ProfilePage} />
       <Route path="/admin" component={AdminPage} />
+      <Route path="/auth" component={AuthPage} />
       <Route component={NotFound} />
     </Switch>
   );
