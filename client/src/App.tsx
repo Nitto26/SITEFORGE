@@ -13,13 +13,13 @@ import AuthPage from "@/pages/auth";
 function Router() {
   return (
     <Switch>
-      <Route path="/" component={Home} />
+      <Route path="/" component={LandingPage} />
+      <Route path="/home" component={Home} />
       <Route path="/events" component={EventsPage} />
       <Route path="/register" component={EventsPage} />
       <Route path="/notices" component={NoticePage} />
       <Route path="/profile" component={ProfilePage} />
       <Route path="/admin" component={AdminPage} />
-      <Route path="/auth" component={AuthPage} />
       <Route component={NotFound} />
     </Switch>
   );

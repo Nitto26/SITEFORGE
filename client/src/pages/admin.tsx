@@ -50,7 +50,10 @@ export default function AdminPage() {
             <p className="text-muted-foreground">Manage RITHI 2026 events and registrations.</p>
           </div>
           <div className="flex gap-3">
-            <Button variant="outline" className="border-white/10 gap-2">
+            <Button onClick={() => (window.location.href = "/home")} variant="outline" className="border-white/10 gap-2">
+              <ArrowRight className="h-4 w-4 rotate-180" /> Back to Portal
+            </Button>
+            <Button variant="outline" className="border-white/10 gap-2 hidden md:flex">
               <Download className="h-4 w-4" /> Export Data
             </Button>
             <Button className="bg-primary hover:bg-primary/90 text-white gap-2">

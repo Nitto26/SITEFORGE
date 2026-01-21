@@ -49,9 +49,9 @@ export default function LandingPage() {
           transition={{ delay: 0.4, duration: 0.8 }}
           className="flex flex-col items-center gap-8"
         >
-          <Link href="/auth">
+          <Link href="/home">
             <Button size="lg" className="h-20 px-12 bg-primary hover:bg-primary/90 text-white font-display text-2xl tracking-[0.2em] rounded-none cyber-border group transition-all">
-              INITIALIZE ACCESS
+              ENTER PORTAL
               <ArrowRight className="ml-4 h-8 w-8 group-hover:translate-x-2 transition-transform" />
             </Button>
           </Link>

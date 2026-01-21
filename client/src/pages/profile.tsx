@@ -71,6 +71,13 @@ export default function ProfilePage() {
               >
                 <Settings className="h-4 w-4" /> Edit Profile
               </Button>
+
+              <Button
+                onClick={() => (window.location.href = "/admin")}
+                className="w-full mt-4 bg-primary/20 text-primary border-primary/30 hover:bg-primary/30 gap-2"
+              >
+                <ShieldCheck className="h-4 w-4" /> Admin Panel
+              </Button>
             </motion.div>
           </div>
 
