@@ -7,6 +7,7 @@ import Home from "@/pages/home";
 import EventsPage from "@/pages/events";
 import NoticePage from "@/pages/notice";
 import ProfilePage from "@/pages/profile";
+import AdminPage from "@/pages/admin";
 
 function Router() {
   return (
@@ -16,6 +17,7 @@ function Router() {
       <Route path="/register" component={EventsPage} />
       <Route path="/notices" component={NoticePage} />
       <Route path="/profile" component={ProfilePage} />
+      <Route path="/admin" component={AdminPage} />
       <Route component={NotFound} />
     </Switch>
   );

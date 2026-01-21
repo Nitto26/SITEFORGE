@@ -159,6 +159,13 @@ export function Layout({ children }: { children: React.ReactNode }) {
                 </Link>
               </li>
               <li>
+                <Link href="/admin">
+                  <span className="hover:text-white cursor-pointer">
+                    Admin
+                  </span>
+                </Link>
+              </li>
+              <li>
                 <Link href="/">
                   <span className="hover:text-white cursor-pointer">
                     Contact
