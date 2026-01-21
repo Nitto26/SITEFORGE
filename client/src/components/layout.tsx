@@ -47,7 +47,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
                 <Zap className="h-6 w-6 text-primary group-hover:text-white transition-colors" />
               </div>
               <span className="font-display font-bold text-xl tracking-wider text-foreground group-hover:text-glow transition-all">
-                NEXUS<span className="text-primary">FEST</span>
+                RITHI
               </span>
             </div>
           </Link>

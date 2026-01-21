@@ -50,7 +50,7 @@ export default function Home() {
               March 15-17, 2026
             </span>
             <h1 className="text-6xl md:text-8xl lg:text-9xl font-display font-black leading-tight mb-6 text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-gray-500">
-              NEXUS<br /><span className="text-stroke-primary text-primary">FEST</span>
+              RITHI<br /><span className="text-stroke-primary text-primary">2026</span>
             </h1>
             <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-10 font-light leading-relaxed">
               Where technology meets culture. Join 5000+ innovators, artists, and gamers for the ultimate 3-day experience.
