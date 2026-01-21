@@ -19,7 +19,8 @@ export function Layout({ children }: { children: React.ReactNode }) {
   const navLinks = [
     { href: "/", label: "Home" },
     { href: "/events", label: "Schedule" },
-    { href: "/register", label: "Register" },
+    { href: "/notices", label: "Notices" },
+    { href: "/profile", label: "Profile" },
   ];
 
   const handleThemeChange = (theme: string) => {

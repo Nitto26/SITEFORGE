@@ -5,13 +5,17 @@ import { Toaster } from "@/components/ui/toaster";
 import NotFound from "@/pages/not-found";
 import Home from "@/pages/home";
 import EventsPage from "@/pages/events";
+import NoticePage from "@/pages/notice";
+import ProfilePage from "@/pages/profile";
 
 function Router() {
   return (
     <Switch>
       <Route path="/" component={Home} />
       <Route path="/events" component={EventsPage} />
-      <Route path="/register" component={EventsPage} /> {/* Simple alias for now */}
+      <Route path="/register" component={EventsPage} />
+      <Route path="/notices" component={NoticePage} />
+      <Route path="/profile" component={ProfilePage} />
       <Route component={NotFound} />
     </Switch>
   );
